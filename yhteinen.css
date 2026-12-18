@@ -20,7 +20,11 @@
 .ylavalikko a:hover { color: var(--mustesininen); }
 .ylavalikko nav a:hover { border-bottom-color: var(--paperi-syva); }
 .ylavalikko nav a[aria-current="page"] { color: var(--mustesininen); border-bottom-color: var(--mustesininen); }
-@media (max-width: 40rem) { .ylavalikko-sisus { gap: 0.2rem 1.5rem; } .ylavalikko nav { margin-left: 0; gap: 0.25rem 1.25rem; } }
+@media (max-width: 40rem) {
+  .ylavalikko-sisus { min-height: 0; padding-block: 0.35rem; }
+  .ylavalikko nav { gap: 0 1.15rem; font-size: 1rem; }
+  .ylavalikko nav a { padding-block: 0.45rem 0.3rem; }
+}
 
 /* Tiedostolistat: nimi ja kuvaus tekstinä, lataus erillisestä napista */
 .tiedostot { list-style: none; margin: 2rem 0 0; padding: 0; }

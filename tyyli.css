@@ -61,12 +61,17 @@ h2[id], h3[id] { scroll-margin-top: 1.5rem; }
 .kesken { margin: 0.75rem 0 0; color: var(--harmaa); font-size: 0.98rem; }
 
 /* ---------- Etusivun avaus: kuva ja nimiö vierekkäin ---------- */
-.avaus { padding-block: clamp(2.5rem, 8vh, 5.5rem) clamp(3rem, 8vh, 5rem); }
-.avaus-ruudukko { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
-.avaus .valokuva { max-width: 15rem; order: 0; }
+/* Avaus: kuva ja teksti yhtenä kokonaisuutena. Kuva täyttää oman alueensa (vain näyttörajaus, kuvaa ei muokata). */
+.avaus { border-bottom: 1px solid var(--paperi-syva); }
+.avaus-ruudukko { display: grid; grid-template-columns: minmax(0, 1fr); }
+.avaus .valokuva { margin: 0; padding: 0; background: none; box-shadow: none; transform: none; max-width: none; }
+.avaus .valokuva img { width: 100%; height: min(68vh, 34rem); object-fit: cover; object-position: 42% 30%; }
+.avaus-teksti { width: min(100% - 2.5rem, 38rem); margin-inline: auto; padding-block: 2rem 3rem; }
 @media (min-width: 52rem) {
-  .avaus-ruudukko { grid-template-columns: 23rem minmax(0, 38rem); gap: clamp(3rem, 6vw, 5.5rem); align-items: center; justify-content: center; }
-  .avaus .valokuva { max-width: none; order: 0; }
+  .avaus-ruudukko { grid-template-columns: minmax(20rem, 40%) minmax(0, 1fr); min-height: min(calc(100vh - 4.1rem), 54rem); }
+  .avaus .valokuva { position: relative; }
+  .avaus .valokuva img { position: absolute; inset: 0; height: 100%; object-position: 40% 35%; }
+  .avaus-teksti { align-self: center; width: auto; max-width: 44rem; margin: 0; padding: 3.5rem clamp(2.5rem, 6vw, 6.5rem); }
 }
 .avaus h1 {
   font-size: clamp(2.9rem, 5.6vw, 4.9rem);
