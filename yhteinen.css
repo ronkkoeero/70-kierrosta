@@ -22,8 +22,8 @@
 .ylavalikko nav a[aria-current="page"] { color: var(--mustesininen); border-bottom-color: var(--mustesininen); }
 @media (max-width: 40rem) {
   .ylavalikko-sisus { min-height: 0; padding-block: 0.35rem; }
-  .ylavalikko nav { gap: 0 1.15rem; font-size: 1rem; }
-  .ylavalikko nav a { padding-block: 0.45rem 0.3rem; }
+  .ylavalikko nav { gap: 0 1.3rem; font-size: 1.12rem; }
+  .ylavalikko nav a { padding-block: 0.55rem 0.4rem; }
 }
 
 /* Tiedostolistat: nimi ja kuvaus tekstinä, lataus erillisestä napista */

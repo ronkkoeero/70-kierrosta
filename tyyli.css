@@ -66,7 +66,7 @@ h2[id], h3[id] { scroll-margin-top: 1.5rem; }
 .avaus { border-bottom: 1px solid var(--paperi-syva); }
 .avaus-ruudukko { display: grid; grid-template-columns: minmax(0, 1fr); }
 .avaus .valokuva { margin: 0; padding: 0; background: none; box-shadow: none; transform: none; max-width: none; }
-.avaus .valokuva img { width: 100%; height: min(68vh, 34rem); object-fit: cover; object-position: 42% 30%; }
+.avaus .valokuva img { width: 100%; height: min(46vh, 24rem); object-fit: cover; object-position: 42% 32%; }
 .avaus-teksti { width: min(100% - 2.5rem, 38rem); margin-inline: auto; padding-block: 2rem 3rem; }
 @media (min-width: 52rem) {
   .avaus-ruudukko {
