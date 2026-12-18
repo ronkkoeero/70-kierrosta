@@ -77,6 +77,13 @@ h2[id], h3[id] { scroll-margin-top: 1.5rem; }
     align-items: center;
     padding-block: 2rem 4.5rem;
   }
+  /* Tietokoneella kuva valokuvakehyksessä, hieman vinossa kuten muillakin sivuilla */
+  .avaus .valokuva {
+    background: #fff;
+    padding: 0.7rem;
+    box-shadow: 0 1px 2px rgba(28, 33, 64, .18), 0 8px 24px -12px rgba(28, 33, 64, .35);
+    transform: rotate(calc(var(--kallistus) * -1));
+  }
   .avaus .valokuva img { height: auto; object-fit: fill; }
   .avaus-teksti { width: auto; max-width: 38rem; margin: 0; padding: 0; }
 }
