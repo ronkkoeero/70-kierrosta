@@ -63,9 +63,9 @@ h2[id], h3[id] { scroll-margin-top: 1.5rem; }
 /* ---------- Etusivun avaus: kuva ja nimiö vierekkäin ---------- */
 .avaus { padding-block: clamp(2.5rem, 8vh, 5.5rem) clamp(3rem, 8vh, 5rem); }
 .avaus-ruudukko { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
-.avaus .valokuva { max-width: 13rem; order: 2; }
+.avaus .valokuva { max-width: 16rem; order: 2; }
 @media (min-width: 52rem) {
-  .avaus-ruudukko { grid-template-columns: 19rem minmax(0, 38rem); gap: clamp(3rem, 6vw, 5.5rem); align-items: center; justify-content: center; }
+  .avaus-ruudukko { grid-template-columns: 23rem minmax(0, 38rem); gap: clamp(3rem, 6vw, 5.5rem); align-items: center; justify-content: center; }
   .avaus .valokuva { max-width: none; order: 0; }
 }
 .avaus h1 {
