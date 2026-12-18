@@ -17,44 +17,35 @@
 
 <header class="ylavalikko">
   <div class="sisus ylavalikko-sisus">
+    <a class="koti" href="/">70 kierrosta auringon ympäri</a>
     <nav aria-label="Sivusto">
-      <a href="lue/">Lue kirja</a>
-      <a href="kuuntele/">Kuuntele</a>
-      <a href="aineisto/">Aineisto</a>
+      <a href="/lue/">Lue kirja</a>
+      <a href="/kuuntele/">Kuuntele</a>
+      <a href="/aineisto/">Aineisto</a>
     </nav>
   </div>
 </header>
 
 <main>
 <div class="avaus">
-  <div class="sisus">
-    <h1><span>70 kierrosta</span><span>auringon</span><span>ympäri</span></h1>
-    <p class="ala">eli muistelmia vanhempieni ja oman elämäni vaiheista</p>
-    <p class="tekija">Pentti Rönkkö</p>
-
-    <div class="toiminnot">
-      <a class="nappi" href="lue/">Lue kirja</a>
-      <a class="nappi toissijainen jatka" href="lue/" hidden>Jatka lukemista</a>
+  <div class="sisus avaus-ruudukko">
+    <div>
+      <h1><span>70 kierrosta</span> <span>auringon ympäri</span></h1>
+      <p class="ala">eli muistelmia vanhempieni ja oman elämäni vaiheista</p>
+      <p class="tekija">Pentti Rönkkö</p>
+      <div class="toiminnot">
+        <a class="nappi" href="lue/">Lue kirja</a>
+        <a class="nappi toissijainen jatka" href="lue/" hidden>Jatka lukemista</a>
+      </div>
     </div>
+    <figure class="valokuva oikealle">
+      <img src="kuvat/pentti-ronkko.jpg" width="396" height="395" alt="Pentti Rönkkö hattu päässä ja tumma puku yllään.">
+      <figcaption>Pentti Rönkkö</figcaption>
+    </figure>
   </div>
 </div>
 
-  <section aria-labelledby="lukijalle">
-    <div class="sisus kaksi">
-      <div class="lainaus kapea">
-        <h2 id="lukijalle">Lukijalle</h2>
-        <p style="margin-top:1.5rem">”Kädessäsi on erikoislaatuinen muistelmateos, oman elämän tapahtumien kerrontaa, alkaen vanhempien sukupolvesta, päätyen 70-vuotispäivän tapahtumiin saakka.”</p>
-        <p>”Tällaisenaan tämä on tarkoitettu vain eräänlaisena siltana menneitten ja poismenevän sukupolven ja elämäänsä elävän tämänpäivän sukupolven välille kertoen siitä, että elettiin sitä ennenkin, kukin sukupolvi tyylillään omissa elämänympyröissään.”</p>
-        <p class="allekirjoitus">Ylivieskassa Leenan päivänä, heinäkuun 22. pnä 1996</p>
-      </div>
-      <figure class="valokuva oikealle">
-        <img src="kuvat/pentti-ronkko.jpg" width="396" height="395" alt="Pentti Rönkkö hattu päässä ja tumma puku yllään.">
-        <figcaption>Pentti Rönkkö</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section aria-label="Sivuston osat">
+  <section class="ovet-osio" aria-label="Sivuston osat">
     <div class="sisus">
       <ul class="ovet">
         <li>
@@ -73,12 +64,22 @@
     </div>
   </section>
 
+  <section aria-labelledby="lukijalle">
+    <div class="sisus">
+      <div class="lainaus kapea">
+        <h2 id="lukijalle">Lukijalle</h2>
+        <p style="margin-top:1.5rem">”Kädessäsi on erikoislaatuinen muistelmateos, oman elämän tapahtumien kerrontaa, alkaen vanhempien sukupolvesta, päätyen 70-vuotispäivän tapahtumiin saakka.”</p>
+        <p>”Tällaisenaan tämä on tarkoitettu vain eräänlaisena siltana menneitten ja poismenevän sukupolven ja elämäänsä elävän tämänpäivän sukupolven välille kertoen siitä, että elettiin sitä ennenkin, kukin sukupolvi tyylillään omissa elämänympyröissään.”</p>
+        <p class="allekirjoitus">Ylivieskassa Leenan päivänä, heinäkuun 22. pnä 1996</p>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="sisus">
     <p>Pentti Rönkkö kirjoitti muistelmansa vuosina 1994–1996.</p>
-    <p><a href="https://docs.google.com/document/d/1Oa8WQ4gUU-BoKiQ-N17jps7KPqfMBTQBv8lfCcOx6vA/edit?usp=sharing">Löysitkö virheen? Kirjoita kohta korjauslistaan.</a></p>
   </div>
 </footer>
 
