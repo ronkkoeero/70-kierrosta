@@ -13,10 +13,11 @@
   padding-block: 0.6rem;
   font-family: var(--otsikko);
 }
+.ylavalikko-sisus { line-height: 1.3; } /* kiinteä, jotta korkeus on sama kaikilla sivuilla */
 .ylavalikko a { color: var(--muste); text-decoration: none; }
 .ylavalikko .koti { font-weight: 700; font-size: 1.2rem; margin-right: auto; }
 .ylavalikko nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; font-weight: 600; font-size: 1.1rem; }
-.ylavalikko nav a { padding-block: 0.3rem; border-bottom: 2px solid transparent; }
+.ylavalikko nav a { display: block; padding-block: 0.3rem; border-bottom: 2px solid transparent; }
 .ylavalikko a:hover { color: var(--mustesininen); }
 .ylavalikko nav a:hover { border-bottom-color: var(--paperi-syva); }
 .ylavalikko nav a[aria-current="page"] { color: var(--mustesininen); border-bottom-color: var(--mustesininen); }
@@ -65,3 +66,6 @@
 .lataa .koko { font-weight: 400; opacity: 0.8; font-variant-numeric: tabular-nums; }
 .lataa:hover { background: var(--mustesininen); color: var(--paperi); }
 .lataa:focus-visible { outline: 2px solid var(--mustesininen); outline-offset: 2px; }
+
+/* Vierityspalkin tila aina varattuna, ettei valikko siirry lyhyillä sivuilla */
+html { scrollbar-gutter: stable; }
