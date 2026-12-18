@@ -146,6 +146,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .sisallys .jatka a:hover { background: var(--muste); }
 .sisallys .kesken { margin: 0.75rem 0 0; color: var(--harmaa); font-size: 0.98rem; }
+.sisallys .myos-tiedostona { margin: 1rem 0 0; font-size: 1rem; }
 .sisallys .ohje { color: var(--harmaa); font-size: 1rem; line-height: 1.6; margin: 2rem 0; }
 .luvut { padding-left: 2.4rem; margin: 0; font-size: 1.1rem; line-height: 1.4; }
 .luvut li { padding: 0.45rem 0; }
