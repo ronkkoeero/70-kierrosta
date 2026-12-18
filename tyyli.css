@@ -160,3 +160,12 @@ footer p { margin-bottom: 0.4rem; }
   .ylavalikko-sisus { font-size: 1.05rem; }
 }
 .tiedostot + .ryhma-otsikko { margin-top: 3rem; }
+
+/* Etusivulla valikko kuuluu avaukseen: tietokoneella se on tekstipuoliskon yläreunassa, kuva ulottuu ylös asti */
+.etusivu .ylavalikko { border-bottom: 0; }
+@media (min-width: 52rem) {
+  .etusivu .ylavalikko { position: absolute; top: 0; left: 40%; right: 0; z-index: 1; background: transparent; }
+  .etusivu .ylavalikko-sisus { width: auto; margin: 0; padding-inline: clamp(2.5rem, 6vw, 6.5rem); }
+  .etusivu .avaus-ruudukko { min-height: min(100vh, 58rem); }
+  .etusivu .avaus-teksti { padding-top: 6rem; }
+}
