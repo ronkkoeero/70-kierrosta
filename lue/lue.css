@@ -30,7 +30,7 @@ a { color: var(--mustesininen); text-underline-offset: 0.18em; text-decoration-t
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--mustesininen); outline-offset: 3px; border-radius: 2px; }
 
-/* Yläpalkki */
+/* Lukutyökalut (Sisällys, tekstin koko) ylävalikon alla; pysyy näkyvissä luettaessa */
 .palkki {
   position: sticky;
   top: 0;
@@ -39,19 +39,19 @@ a:hover { text-decoration-thickness: 2px; }
   border-bottom: 1px solid var(--paperi-syva);
 }
 .palkki-sisus {
-  width: min(100% - 2.5rem, 68rem);
+  width: min(100% - 2.5rem, 36rem);
   margin-inline: auto;
   display: flex;
   align-items: center;
-  gap: 1.25rem;
-  min-height: 4rem;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.25rem;
   font-family: var(--otsikko);
   font-size: 1.1rem;
   font-weight: 600;
 }
-.palkki a { text-decoration: none; }
+.palkki a { text-decoration: none; color: var(--mustesininen); }
 .palkki a:hover { text-decoration: underline; }
-.palkki .kotiin { color: var(--muste); font-weight: 700; font-size: 1.2rem; margin-right: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .koko { display: flex; gap: 0.25rem; }
 .koko button {
   font: 600 1.05rem/1 var(--otsikko);

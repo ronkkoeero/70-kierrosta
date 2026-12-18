@@ -10,20 +10,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/valikko.css">
 <link rel="stylesheet" href="lue.css">
 <script>try{var k=localStorage.getItem("lue-koko");if(k)document.documentElement.dataset.koko=k;}catch(e){}</script>
 </head>
 <body>
-<header class="palkki">
-  <nav class="palkki-sisus" aria-label="Lukunäkymä">
-    <a href="../" class="kotiin">70 kierrosta auringon ympäri</a>
+<header class="ylavalikko">
+  <div class="ylavalikko-sisus">
+    <a class="koti" href="/">70 kierrosta auringon ympäri</a>
+    <nav aria-label="Sivusto">
+      <a href="/lue/" aria-current="page">Lue kirja</a>
+      <a href="/kuuntele/">Kuuntele</a>
+      <a href="/aineisto/">Aineisto</a>
+    </nav>
+  </div>
+</header>
+<div class="palkki">
+  <div class="palkki-sisus" role="toolbar" aria-label="Lukeminen">
     <a href="./" class="avaa-sisallys">Sisällys</a>
     <div class="koko" role="group" aria-label="Tekstin koko">
       <button type="button" data-koko="-1" aria-label="Pienennä tekstiä">A<span aria-hidden="true">−</span></button>
       <button type="button" data-koko="1" aria-label="Suurenna tekstiä">A<span aria-hidden="true">+</span></button>
     </div>
-  </nav>
-</header>
+  </div>
+</div>
 <dialog class="paneeli" aria-labelledby="paneeli-otsikko">
   <div class="paneeli-yla">
     <h2 id="paneeli-otsikko">Sisällys</h2>
