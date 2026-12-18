@@ -63,7 +63,7 @@ h2[id], h3[id] { scroll-margin-top: 1.5rem; }
 /* ---------- Etusivun avaus: kuva ja nimiö vierekkäin ---------- */
 .avaus { padding-block: clamp(2.5rem, 8vh, 5.5rem) clamp(3rem, 8vh, 5rem); }
 .avaus-ruudukko { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
-.avaus .valokuva { max-width: 16rem; order: 2; }
+.avaus .valokuva { max-width: 15rem; order: 0; }
 @media (min-width: 52rem) {
   .avaus-ruudukko { grid-template-columns: 23rem minmax(0, 38rem); gap: clamp(3rem, 6vw, 5.5rem); align-items: center; justify-content: center; }
   .avaus .valokuva { max-width: none; order: 0; }
@@ -77,7 +77,7 @@ h2[id], h3[id] { scroll-margin-top: 1.5rem; }
   text-wrap: balance;
 }
 .avaus .ala { font-size: 1.2rem; font-style: italic; margin-bottom: 0.3rem; }
-.avaus .tekija { font-family: var(--otsikko); font-size: 1.45rem; font-weight: 600; margin: 0; }
+.avaus .tekija { font-family: var(--otsikko); font-size: 1.35rem; font-weight: 600; letter-spacing: 0.01em; color: var(--mustesininen); margin: 0 0 0.6rem; }
 .avaus .ote { margin: 1.75rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--paperi-syva); }
 .avaus .ote p { margin: 0; color: var(--harmaa); font-size: 1.05rem; line-height: 1.6; }
 .avaus .toiminnot { margin-top: 1.75rem; }
@@ -138,21 +138,10 @@ section + section { border-top: 1px solid var(--paperi-syva); }
 .aanite h3, .aanite h4 { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; margin-bottom: 0.5rem; }
 .aanite .kesto { font-family: var(--leipa); font-weight: 400; font-size: 1rem; color: var(--harmaa); font-variant-numeric: tabular-nums; }
 audio { width: 100%; display: block; }
-.aanite .lataa { font-size: 0.95rem; margin-top: 0.35rem; display: inline-block; }
+.aanite .lataa { margin-top: 0.6rem; }
 
 /* ---------- Tiedostoluettelo ---------- */
-.tiedostot { list-style: none; margin: 2rem 0 0; padding: 0; }
-.tiedostot li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 0.25rem 1.5rem;
-  padding: 0.9rem 0;
-  border-bottom: 1px solid var(--paperi-syva);
 }
-.tiedostot li:first-child { border-top: 1px solid var(--paperi-syva); }
-.tiedostot .nimi { font-weight: 600; }
-.tiedostot .selite { grid-column: 1; color: var(--harmaa); font-size: 0.98rem; }
-.tiedostot .koko { grid-row: 1 / span 2; grid-column: 2; align-self: center; color: var(--harmaa); font-size: 0.95rem; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 .ryhma-otsikko { margin-top: 3rem; }
 
 /* ---------- Alatunniste ---------- */
@@ -165,3 +154,4 @@ footer p { margin-bottom: 0.4rem; }
   section { padding-block: 3.25rem; }
   .ylavalikko-sisus { font-size: 1.05rem; }
 }
+.tiedostot + .ryhma-otsikko { margin-top: 3rem; }

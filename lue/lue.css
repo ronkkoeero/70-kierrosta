@@ -223,7 +223,4 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 /* Kirja tiedostona */
-h2.tiedostona { font-family: var(--otsikko); font-weight: 600; font-size: 1.6rem; margin: 3.5rem 0 0.75rem; }
-ul.tiedostona { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; }
-ul.tiedostona a { font-weight: 600; }
-ul.tiedostona span { display: block; color: var(--harmaa); font-size: 0.95rem; }
+h2.tiedostona { font-family: var(--otsikko); font-weight: 600; font-size: 1.6rem; margin: 3.5rem 0 0; }

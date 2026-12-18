@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/valikko.css">
+<link rel="stylesheet" href="/yhteinen.css">
 <link rel="stylesheet" href="lue.css">
 <script>try{var k=localStorage.getItem("lue-koko");if(k)document.documentElement.dataset.koko=k;}catch(e){}</script>
 </head>
@@ -117,9 +117,17 @@
     <li><a href="79-liite-ronkon-suku.html">Liite: Rönkön suku</a></li>
   </ol>
   <h2 class="tiedostona">Kirja tiedostona</h2>
-  <ul class="tiedostona">
-    <li><a href="../tiedostot/70-kierrosta-auringon-ympari.pdf">Lataa PDF</a> <span>647 sivua, 11 Mt. Tulostamiseen ja koko kirjan selaamiseen.</span></li>
-    <li><a href="../tiedostot/70-kierrosta-auringon-ympari.epub">Lataa e-kirja (EPUB)</a> <span>6 Mt. Avautuu e-kirjanlukijassa sekä puhelimen kirjasovelluksessa, kuten Apple Booksissa tai Google Play Kirjoissa.</span></li>
+  <ul class="tiedostot">
+    <li>
+      <span class="nimi">PDF</span>
+      <span class="selite">647 sivua. Tulostamiseen ja koko kirjan selaamiseen.</span>
+      <a class="lataa" href="../tiedostot/70-kierrosta-auringon-ympari.pdf" download aria-label="Lataa kirja PDF-tiedostona (PDF, 11 Mt)"><svg class="ikoni" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.75v8.5M4.25 6.75 8 10.5l3.75-3.75M2.5 14h11"/></svg><span class="muoto">PDF</span><span class="koko">11 Mt</span></a>
+    </li>
+    <li>
+      <span class="nimi">E-kirja</span>
+      <span class="selite">Avautuu e-kirjanlukijassa sekä puhelimen kirjasovelluksessa, kuten Apple Booksissa tai Google Play Kirjoissa.</span>
+      <a class="lataa" href="../tiedostot/70-kierrosta-auringon-ympari.epub" download aria-label="Lataa kirja e-kirjana (EPUB, 6 Mt)"><svg class="ikoni" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.75v8.5M4.25 6.75 8 10.5l3.75-3.75M2.5 14h11"/></svg><span class="muoto">EPUB</span><span class="koko">6 Mt</span></a>
+    </li>
   </ul>
 </main>
 <script src="lue.js"></script>
