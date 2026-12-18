@@ -41,44 +41,40 @@
         <p>”Kädessäsi on erikoislaatuinen muistelmateos, oman elämän tapahtumien kerrontaa, alkaen vanhempien sukupolvesta, päätyen 70-vuotispäivän tapahtumiin saakka.”</p>
       </blockquote>
       <div class="toiminnot">
-        <a class="nappi" href="lue/">Lue kirja</a>
-        <a class="nappi toissijainen jatka" href="lue/" hidden>Jatka lukemista</a>
+        <a class="nappi jatka" href="lue/" hidden>Jatka lukemista</a>
+        <a class="nappi lue" href="lue/">Lue kirja</a>
       </div>
+      <p class="kesken" hidden></p>
       <p class="muut">Myös <a href="kuuntele/">Kustaan haastattelut</a> ja <a href="aineisto/">alkuperäinen aineisto</a>.</p>
     </div>
   </div>
 </div>
 
-  <section aria-labelledby="lukijalle">
-    <div class="sisus">
-      <div class="lainaus kapea">
-        <h2 id="lukijalle">Lukijalle</h2>
-        <p style="margin-top:1.5rem">”Tällaisenaan tämä on tarkoitettu vain eräänlaisena siltana menneitten ja poismenevän sukupolven ja elämäänsä elävän tämänpäivän sukupolven välille kertoen siitä, että elettiin sitä ennenkin, kukin sukupolvi tyylillään omissa elämänympyröissään.”</p>
-        <p class="allekirjoitus">Ylivieskassa Leenan päivänä, heinäkuun 22. pnä 1996</p>
-      </div>
-    </div>
+  <section class="sitaatti" aria-label="Lukijalle">
+    <figure>
+      <blockquote>
+        <p>”Tällaisenaan tämä on tarkoitettu vain eräänlaisena siltana menneitten ja poismenevän sukupolven ja elämäänsä elävän tämänpäivän sukupolven välille kertoen siitä, että elettiin sitä ennenkin, kukin sukupolvi tyylillään omissa elämänympyröissään.”</p>
+      </blockquote>
+      <figcaption>Ylivieskassa Leenan päivänä, heinäkuun 22. pnä 1996</figcaption>
+    </figure>
   </section>
 
 </main>
 
-<footer>
-  <div class="sisus">
-    <p>Pentti Rönkkö kirjoitti muistelmansa vuosina 1994–1996.</p>
-  </div>
-</footer>
 
 <script>
-  // Jos lukeminen on kesken, näytetään "Jatka lukemista" (sama tieto kuin lukunäkymässä)
+  // Jos lukeminen on kesken: "Jatka lukemista" päänapiksi ja kohta napin alle
   (function () {
     try {
       var t = JSON.parse(localStorage.getItem("lue-kohta") || "null");
       if (!t || !t.sivu) return;
-      var a = document.querySelector(".toiminnot .jatka");
-      a.href = "lue/" + t.sivu + "#jatka";
-      var pieni = document.createElement("small");
-      pieni.textContent = "Luku " + t.nro + ": " + t.otsikko;
-      a.appendChild(pieni);
-      a.hidden = false;
+      var jatka = document.querySelector(".toiminnot .jatka");
+      jatka.href = "lue/" + t.sivu + "#jatka";
+      jatka.hidden = false;
+      document.querySelector(".toiminnot .lue").classList.add("toissijainen");
+      var kesken = document.querySelector(".kesken");
+      kesken.textContent = "Viimeksi luit: Luku " + t.nro + ", " + t.otsikko;
+      kesken.hidden = false;
     } catch (e) {}
   })();
 </script>

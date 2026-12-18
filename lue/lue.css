@@ -144,7 +144,7 @@ a:hover { text-decoration-thickness: 2px; }
   text-decoration: none;
 }
 .sisallys .jatka a:hover { background: var(--muste); }
-.sisallys .jatka small { display: block; font-family: var(--leipa); font-weight: 400; font-size: 0.95rem; opacity: .85; margin-top: 0.15rem; }
+.sisallys .kesken { margin: 0.75rem 0 0; color: var(--harmaa); font-size: 0.98rem; }
 .sisallys .ohje { color: var(--harmaa); font-size: 1rem; line-height: 1.6; margin: 2rem 0; }
 .luvut { padding-left: 2.4rem; margin: 0; font-size: 1.1rem; line-height: 1.4; }
 .luvut li { padding: 0.45rem 0; }

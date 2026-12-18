@@ -87,12 +87,12 @@
     if (t && t.sivu) {
       var a = jatka.querySelector("a");
       a.href = t.sivu + "#jatka";
-      a.innerHTML = "";
-      a.appendChild(document.createTextNode("Jatka lukemista"));
-      var pieni = document.createElement("small");
-      pieni.textContent = "Luku " + t.nro + ": " + t.otsikko;
-      a.appendChild(pieni);
       jatka.hidden = false;
+      var kesken = document.querySelector(".kesken");
+      if (kesken) {
+        kesken.textContent = "Viimeksi luit: Luku " + t.nro + ", " + t.otsikko;
+        kesken.hidden = false;
+      }
     }
   }
 })();
