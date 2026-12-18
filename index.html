@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>70 kierrosta auringon ympäri – Pentti Rönkkö</title>
+<meta name="description" content="Pentti Rönkön muistelmat vuosilta 1926–1996 luettavaksi ja ladattavaksi, sekä hänen isänsä Kustaa Rönkön haastattelut.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tyyli.css">
+</head>
+<body>
+
+<header class="ylavalikko">
+  <div class="sisus ylavalikko-sisus">
+    <nav aria-label="Sivusto">
+      <a href="lue/">Lue kirja</a>
+      <a href="kuuntele/">Kuuntele</a>
+      <a href="aineisto/">Aineisto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="avaus">
+  <div class="sisus">
+    <h1><span>70 kierrosta</span><span>auringon</span><span>ympäri</span></h1>
+    <p class="ala">eli muistelmia vanhempieni ja oman elämäni vaiheista</p>
+    <p class="tekija">Pentti Rönkkö</p>
+
+    <div class="toiminnot">
+      <a class="nappi" href="lue/">Lue kirja</a>
+      <a class="nappi toissijainen jatka" href="lue/" hidden>Jatka lukemista</a>
+    </div>
+  </div>
+</div>
+
+  <section aria-labelledby="lukijalle">
+    <div class="sisus kaksi">
+      <div class="lainaus kapea">
+        <h2 id="lukijalle">Lukijalle</h2>
+        <p style="margin-top:1.5rem">”Kädessäsi on erikoislaatuinen muistelmateos, oman elämän tapahtumien kerrontaa, alkaen vanhempien sukupolvesta, päätyen 70-vuotispäivän tapahtumiin saakka.”</p>
+        <p>”Tällaisenaan tämä on tarkoitettu vain eräänlaisena siltana menneitten ja poismenevän sukupolven ja elämäänsä elävän tämänpäivän sukupolven välille kertoen siitä, että elettiin sitä ennenkin, kukin sukupolvi tyylillään omissa elämänympyröissään.”</p>
+        <p class="allekirjoitus">Ylivieskassa Leenan päivänä, heinäkuun 22. pnä 1996</p>
+      </div>
+      <figure class="valokuva oikealle">
+        <img src="kuvat/pentti-ronkko.jpg" width="396" height="395" alt="Pentti Rönkkö hattu päässä ja tumma puku yllään.">
+        <figcaption>Pentti Rönkkö</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-label="Sivuston osat">
+    <div class="sisus">
+      <ul class="ovet">
+        <li>
+          <h2><a href="lue/">Lue kirja</a></h2>
+          <p>Muistelmat luku kerrallaan selaimessa sekä PDF- ja EPUB-tiedostoina.</p>
+        </li>
+        <li>
+          <h2><a href="kuuntele/">Kuuntele</a></h2>
+          <p>Kustaa Rönkön haastattelut ja Kajaanin Herättäjäjuhlien iltaseurat 1998.</p>
+        </li>
+        <li>
+          <h2><a href="aineisto/">Alkuperäinen aineisto</a></h2>
+          <p>Konekirjoitettu alkuperäinen, Word-tiedosto, tilastot ja haastattelujen lähdetiedostot.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="sisus">
+    <p>Pentti Rönkkö kirjoitti muistelmansa vuosina 1994–1996.</p>
+    <p><a href="https://docs.google.com/document/d/1Oa8WQ4gUU-BoKiQ-N17jps7KPqfMBTQBv8lfCcOx6vA/edit?usp=sharing">Löysitkö virheen? Kirjoita kohta korjauslistaan.</a></p>
+  </div>
+</footer>
+
+<script>
+  // Jos lukeminen on kesken, näytetään "Jatka lukemista" (sama tieto kuin lukunäkymässä)
+  (function () {
+    try {
+      var t = JSON.parse(localStorage.getItem("lue-kohta") || "null");
+      if (!t || !t.sivu) return;
+      var a = document.querySelector(".toiminnot .jatka");
+      a.href = "lue/" + t.sivu + "#jatka";
+      var pieni = document.createElement("small");
+      pieni.textContent = "Luku " + t.nro + ": " + t.otsikko;
+      a.appendChild(pieni);
+      a.hidden = false;
+    } catch (e) {}
+  })();
+</script>
+
+</body>
+</html>
