@@ -163,8 +163,7 @@ audio { width: 100%; display: block; }
 .tiedostot .koko { grid-row: 1 / span 2; grid-column: 2; align-self: center; color: var(--harmaa); font-size: 0.95rem; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 .ryhma-otsikko { margin-top: 3rem; }
 
-/* ---------- Korjaukset ja alatunniste ---------- */
-.korjaukset { background: var(--paperi-syva); }
+/* ---------- Alatunniste ---------- */
 footer { padding-block: 3rem 4rem; color: var(--harmaa); font-size: 0.95rem; border-top: 1px solid var(--paperi-syva); }
 footer p { margin-bottom: 0.4rem; }
 
