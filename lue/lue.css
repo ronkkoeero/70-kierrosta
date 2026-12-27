@@ -92,6 +92,8 @@ a:hover { text-decoration-thickness: 2px; }
 .luku h2 { font-family: var(--otsikko); font-weight: 600; font-size: 1.5em; line-height: 1.1; margin: 2.5em 0 0.8em; }
 .luku p { margin: 0 0 1em; hyphens: auto; -webkit-hyphens: auto; }
 .luku p.keski { text-align: center; }
+/* Kohta, johon Vuodet-sivulta tultiin */
+.luku .kohta:target { background: #C9D3EA; box-shadow: 0 0 0 0.15em #C9D3EA; scroll-margin-top: 30vh; }
 .luku figure { margin: 2em 0; }
 .luku figure img { display: block; max-width: 100%; height: auto; margin-inline: auto; background: #fff; }
 .luku figcaption { font-size: 0.85em; color: var(--harmaa); line-height: 1.45; margin-top: 0.6em; text-align: center; }

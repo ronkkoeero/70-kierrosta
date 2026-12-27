@@ -1,0 +1,63 @@
+/* Pentin kartta */
+.karttasivu { padding-block: clamp(1.75rem, 5vh, 3.25rem) 4rem; }
+.karttasivu h1 { font-size: clamp(2.4rem, 5.5vw, 3.6rem); font-weight: 700; letter-spacing: -0.02em; line-height: 0.95; }
+.johdanto { margin: 0.9rem 0 0; max-width: 38rem; }
+
+.kartta { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 1.75rem; }
+.valinta { display: flex; gap: 1.5rem; font-family: var(--otsikko); }
+.valinta button { padding: 0.45rem 0; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muste); font: inherit; font-weight: 600; font-size: 1.2rem; line-height: 1.2; cursor: pointer; }
+.valinta button:hover { border-bottom-color: #C3CDD3; }
+.valinta button[aria-pressed="true"] { color: var(--mustesininen); border-bottom-color: var(--mustesininen); }
+
+.kartta-ala { height: min(54vh, 25rem); background: #D3DDE3; border-radius: 3px; overflow: hidden; }
+.kartta[data-ryhma="matkat"] .kartta-ala { height: min(42vh, 18.5rem); }
+.kartta-ala svg { display: block; width: 100%; height: 100%; cursor: pointer; font-family: var(--otsikko); -webkit-user-select: none; user-select: none; }
+.maa { fill: #E3E6E0; stroke: #C3CCCC; stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+.suomi { fill: #F6F8F4; stroke: #B3BEBE; stroke-width: 0.7; vector-effect: non-scaling-stroke; }
+.vesi { fill: #D3DDE3; fill-rule: evenodd; }
+.reitti { fill: none; stroke: var(--mustesininen); opacity: 0.2; }
+.reitti.nyt { opacity: 0.85; stroke-linecap: round; }
+.piste { fill: var(--mustesininen); }
+.piste.tuleva { fill: #96A0AB; }
+.rengas { fill: #F6F8F4; stroke: var(--mustesininen); }
+.paikannimi { fill: var(--muste); font-weight: 500; paint-order: stroke; stroke: rgb(246 248 244 / 0.75); stroke-linejoin: round; }
+.paikannimi.tuleva { fill: #6B7480; }
+.paikannimi.nyt { fill: var(--mustesininen); font-weight: 600; }
+
+.askel { display: flex; align-items: center; gap: 0.5rem; margin-left: -0.75rem; font-family: var(--otsikko); font-weight: 500; color: var(--harmaa); font-variant-numeric: tabular-nums; }
+#laskuri { min-width: 3.6rem; text-align: center; }
+.askel button { flex: none; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 3px; background: transparent; color: var(--mustesininen); cursor: pointer; }
+.askel button:hover { background: var(--paperi-syva); }
+.askel button:disabled { opacity: 0.25; cursor: default; background: transparent; }
+.askel svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; margin: auto; }
+.paikka h2 { margin-top: 0.4rem; font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 700; letter-spacing: -0.03em; line-height: 0.95; color: var(--mustesininen); }
+.aika { margin: 0.8rem 0 0; font-family: var(--otsikko); font-weight: 600; font-size: 1.35rem; line-height: 1.2; color: var(--kuusi); font-variant-numeric: tabular-nums; }
+.mita { margin: 0.25rem 0 0; line-height: 1.45; }
+.paikka blockquote { margin: 1.4rem 0 0; }
+.paikka blockquote p { margin: 0; font-style: italic; font-size: 1.15rem; line-height: 1.6; text-wrap: pretty; }
+.linkit { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0.8rem 0 0; font-size: 1rem; }
+.linkit a { padding-block: 0.3rem; }
+@media (min-width: 52rem) {
+  .kartta { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); column-gap: clamp(2rem, 4vw, 3.5rem); }
+  .valinta { grid-column: 1 / -1; }
+  .kartta-ala { height: clamp(26rem, 68vh, 40rem); }
+  .kartta[data-ryhma="matkat"] .kartta-ala { height: clamp(24rem, 56vh, 32rem); }
+  .paikka { padding-top: 0.5rem; }
+}
+
+.lahteet { margin-top: 3.5rem; padding-top: 2.75rem; border-top: 1px solid #C3CDD3; }
+.lahteet h2 { font-size: clamp(1.6rem, 3vw, 2rem); }
+.lahteet h3 { margin-top: 2rem; }
+.taulu { overflow-x: auto; margin-top: 0.75rem; }
+.taulu table { border-collapse: collapse; width: 100%; font-size: 1rem; line-height: 1.4; }
+.taulu th, .taulu td { padding: 0.45rem 1rem 0.45rem 0; text-align: left; vertical-align: baseline; border-bottom: 1px solid var(--paperi-syva); }
+.taulu th { font-weight: 600; }
+.taulu thead th { font-family: var(--otsikko); border-bottom-color: var(--harmaa); }
+.taulu td:nth-child(2), .taulu td:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.huom { margin: 1.5rem 0 0; font-size: 0.98rem; color: var(--harmaa); }
+@media (max-width: 40rem) {
+  .taulu thead { display: none; }
+  .taulu tr { display: grid; grid-template-columns: 1fr auto; column-gap: 1rem; padding-block: 0.6rem; border-bottom: 1px solid var(--paperi-syva); }
+  .taulu th, .taulu td { padding: 0.1rem 0; border: 0; }
+  .taulu td:nth-child(2), .taulu td:last-child { text-align: right; }
+}

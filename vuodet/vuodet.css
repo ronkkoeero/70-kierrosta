@@ -1,0 +1,87 @@
+/* Pentin vuodet: jana ja valitun vuoden sivu */
+.vuodet { padding-block: clamp(1.75rem, 5vh, 3.25rem) 4rem; }
+.vuodet h1 { font-size: clamp(2.4rem, 5.5vw, 3.6rem); font-weight: 700; letter-spacing: -0.02em; line-height: 0.95; }
+.johdanto { margin: 0.9rem 0 0; max-width: 38rem; }
+
+/* Jana: piirros ja sen päällä näkymätön liukusäädin, jonka nuppi on täsmälleen yhden vuoden levyinen */
+.jana { margin-top: 2rem; }
+.jana-nimi { margin: 0 0 0.25rem; font-size: 0.95rem; line-height: 1.4; color: var(--harmaa); }
+.jana-alue { position: relative; border-radius: 2px; }
+.jana-alue:has(input:focus-visible) { outline: 3px solid var(--mustesininen); outline-offset: 5px; }
+.jana svg { display: block; width: 100%; overflow: visible; font-family: var(--otsikko); }
+.jana input {
+  position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0;
+  opacity: 0; cursor: ew-resize; -webkit-appearance: none; appearance: none; touch-action: pan-y;
+}
+.jana input::-webkit-slider-thumb { -webkit-appearance: none; width: var(--vuosi); height: 200px; border: 0; }
+.jana input::-moz-range-thumb { width: var(--vuosi); height: 200px; border: 0; border-radius: 0; }
+.palkki-v { fill: var(--mustesininen); opacity: 0.42; }
+.palkki-v.nyt { opacity: 1; }
+.pohja { stroke: var(--harmaa); stroke-width: 1; opacity: 0.55; }
+.merkki-v { fill: var(--kuusi); }
+.merkki-v.nyt { fill: var(--mustesininen); }
+.nauha { fill: var(--paperi-syva); }
+.nauha.virka { fill: #C3CDD3; }
+.nauha.nyt { fill: var(--mustesininen); }
+.nauha-nimi { font-size: 14px; font-weight: 600; fill: var(--muste); text-anchor: middle; }
+.nauha-nimi.nyt { fill: var(--paperi); }
+.kirjoitus { fill: var(--kuusi); }
+.kirjoitus-nimi { font-size: 14px; font-weight: 500; fill: var(--kuusi); text-anchor: end; }
+.asteikko { font-size: 14px; font-weight: 500; fill: var(--harmaa); text-anchor: middle; font-variant-numeric: tabular-nums; }
+.osoitin { stroke: var(--mustesininen); stroke-width: 1.5; }
+.vihje {
+  position: absolute; top: 0; transform: translateX(-50%); pointer-events: none; white-space: nowrap;
+  background: var(--muste); color: var(--paperi); font-family: var(--otsikko); font-size: 0.95rem; line-height: 1.2;
+  padding: 0.25rem 0.5rem; border-radius: 2px;
+}
+
+/* Valittu vuosi */
+.vuosi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; margin-top: 1.75rem; }
+.numero-rivi { display: flex; align-items: center; gap: 0.6rem; }
+#numero { font-size: clamp(4.6rem, 11vw, 8.2rem); font-weight: 700; letter-spacing: -0.04em; line-height: 0.85; font-variant-numeric: tabular-nums; color: var(--mustesininen); }
+.numero-rivi button { flex: none; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 3px; background: transparent; color: var(--mustesininen); cursor: pointer; }
+.numero-rivi button:hover { background: var(--paperi-syva); }
+.numero-rivi button:disabled { opacity: 0.25; cursor: default; background: transparent; }
+.numero-rivi button:first-child { margin-left: -0.75rem; }
+.numero-rivi svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; margin: auto; }
+.ika { margin: 1rem 0 0; font-style: italic; }
+#vaihe { margin-top: 0.9rem; font-family: var(--otsikko); font-weight: 600; font-size: 1.15rem; line-height: 1.25; }
+#vaihe a { display: block; padding-block: 0.3rem; text-decoration: none; }
+#vaihe a:hover { text-decoration: underline; }
+.luvut { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem 1rem; margin: 1.25rem 0 0; padding-top: 1.1rem; border-top: 1px solid #C3CDD3; max-width: 22rem; }
+.luvut div { display: flex; flex-direction: column-reverse; }
+.luvut dt { font-size: 0.92rem; line-height: 1.3; color: var(--harmaa); }
+.luvut dd { margin: 0; font-family: var(--otsikko); font-weight: 600; font-size: 1.5rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.luvut-huom { margin: 0.7rem 0 0; font-size: 0.92rem; line-height: 1.4; color: var(--harmaa); }
+
+.vuosi-runko { min-height: 18rem; }
+.hetki { max-width: 36rem; }
+.hetki + .hetki { margin-top: 1.9rem; }
+.hetki h3 { font-size: 1.45rem; line-height: 1.15; }
+.hetki .paiva { color: var(--kuusi); margin-right: 0.35rem; font-variant-numeric: tabular-nums; }
+.hetki blockquote { margin: 0.5rem 0 0; }
+.hetki blockquote p { margin: 0; font-style: italic; font-size: 1.12rem; line-height: 1.6; text-wrap: pretty; }
+.hetki .lue { display: inline-block; padding-block: 0.3rem; font-size: 1rem; }
+.matkat { list-style: none; margin: 0.4rem 0 0; padding: 0; }
+.matkat a { display: inline-block; padding-block: 0.3rem; }
+.hiljainen { max-width: 32rem; margin: 0; }
+.vuosi-runko .valokuva { margin: 0.5rem 0 2.25rem; max-width: 24rem; }
+.vuosi-runko .valokuva.pysty { max-width: 15rem; }
+@media (min-width: 52rem) {
+  .vuosi { grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: clamp(2.5rem, 5vw, 4.5rem); margin-top: 2.5rem; }
+  .vuosi-runko { min-height: 27rem; padding-top: 0.5rem; }
+}
+
+/* Vaiheet ja taulukko */
+.kaikki { margin-top: 3.5rem; padding-block: 2.75rem 0; border-top: 1px solid #C3CDD3; }
+.kaikki h2 { font-size: clamp(1.6rem, 3vw, 2rem); }
+.kaikki ol { margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.kaikki ol a { display: inline-block; padding-block: 0.3rem; line-height: 1.4; }
+.kaikki details { margin-top: 1.75rem; }
+.kaikki summary { cursor: pointer; font-family: var(--otsikko); font-weight: 600; font-size: 1.15rem; padding-block: 0.5rem; color: var(--mustesininen); }
+.kaikki details p { max-width: 36rem; font-size: 1rem; }
+.taulu { overflow-x: auto; }
+.taulu table { border-collapse: collapse; font-family: var(--otsikko); font-size: 1rem; font-variant-numeric: tabular-nums; }
+.taulu th, .taulu td { padding: 0.25rem 0.9rem 0.25rem 0; text-align: right; font-weight: 500; }
+.taulu th:first-child { text-align: left; }
+.taulu tr:first-child th { font-weight: 600; border-bottom: 1px solid var(--harmaa); }
