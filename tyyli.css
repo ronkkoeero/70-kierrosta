@@ -101,6 +101,7 @@ h2[id], h3[id] { scroll-margin-top: 1.5rem; }
 .avaus .ote p { margin: 0; color: var(--harmaa); font-size: 1.05rem; line-height: 1.6; }
 .avaus .toiminnot { margin-top: 1.75rem; }
 .avaus .muut { margin: 1.25rem 0 0; font-size: 1rem; color: var(--harmaa); }
+.avaus .muut + .muut { margin-top: 0.4rem; }
 
 /* ---------- Etusivun sitaatti: alkusanojen lause koko leveydeltä ---------- */
 .sitaatti { background: var(--paperi-syva); padding-block: clamp(3.5rem, 10vh, 7rem); }
